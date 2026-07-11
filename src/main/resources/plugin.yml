@@ -1,0 +1,18 @@
+name: Astel
+version: 1.0.0
+main: io.github.astail.astel.AstelPlugin
+description: "サーバーに入っているプラグインのコマンド一覧・使い方・説明を /astel で表示する案内板プラグインです。"
+api-version: '26.2'
+author: astail
+
+commands:
+  astel:
+    description: "サーバー内プラグインのコマンド一覧と使い方を表示します。"
+    usage: "/astel [<プラグイン名>|all|help]"
+    permission: astel.use
+    permission-message: "§cこのコマンドを実行する権限がありません。"
+
+permissions:
+  astel.use:
+    description: "/astel でプラグインのコマンド一覧・使い方・説明を表示することを許可します。"
+    default: true
