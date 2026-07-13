@@ -9,6 +9,7 @@ commands:
   astel:
     description: "サーバー内プラグインのコマンド一覧と使い方を表示します。"
     usage: "/astel [<プラグイン名>|all|help]"
+    aliases: [astail]
     permission: astel.use
     permission-message: "§cこのコマンドを実行する権限がありません。"
 
